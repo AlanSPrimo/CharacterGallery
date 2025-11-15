@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeria de Personagens - Rick and Morty</title>
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container">
+            <h1>Galeria de Personagens</h1>
+            <img src="image/morty.webp" alt="Morty fazendo careta">
+        </div>
+    </header>
+
+    <main class="container">
+        
+        <div id="personagens-container" class="card-grid">
+        </div>
+
+        <div id="loading-indicator" class="loading">
+            <p>Carregando personagens...</p>
+        </div>
+
+    </main>
+
+    <footer class="site-footer">
+        <p>Projeto Galeria de Personagens - Wubba Lubba Dub Dub.</p>
+    </footer>
+
+    <!--Joguei o inicializador do JS no final, para o HTML carregar primeiro-->
+    <script src="script.js"></script>
+
+</body>
+</html>
